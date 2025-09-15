@@ -1,0 +1,47 @@
+.container {
+    font-family: Arial, sans-serif;
+    color: darkblue;
+    padding: 20px;
+    background-color: green;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #352504;
+}
+
+.conteudo {
+    background-color: #bdeadb;
+    color: black;
+}
+
+.filhos p:nth-child(3) {
+    color: purple;
+    text-decoration: underline;
+}
+
+.titulo {
+    display: flex;
+    background-color: #ddeadd;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subTitulo {
+    display: flex;
+    background-color: #cdeadc;
+}
+
+.conteudo > p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6;
+    }
+}
